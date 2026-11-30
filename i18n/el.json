@@ -2,11 +2,15 @@
 	"@metadata": {
 		"authors": [
 			"Giannaras99",
+			"Jimkats",
 			"Norhorn",
 			"SkarletWitch"
 		]
 	},
 	"cosmos-desc": "Το Cosmos είναι ένα θέμα βασισμένο στο θέμα του Fandom - Oasis. Σχεδιασμένο και βελτιωμένο από το αρχικό, μπορεί να παρέχει ένα πλήρες θέμα του MediaWiki για χρήστες που μεταφέρονται από το Fandom, ή και όχι.",
+	"cosmos-adminlinks-edit-css": "Επεξεργασία αρχείου CSS",
+	"cosmos-adminlinks-edit-js": "Επεξεργασία αρχείου JS",
+	"cosmos-adminlinks-edit-navigation": "Επεξεργασία πλοήγησης",
 	"cosmos-anonymous": "Ανώνυμος",
 	"cosmos-counter-label": "$1 {{PLURAL:$1|λήμμα|λήμματα}}",
 	"cosmos-createpage-header": "Δημιουργία ενός νέου άρθρου",
