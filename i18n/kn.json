@@ -1,0 +1,18 @@
+{
+	"@metadata": {
+		"authors": [
+			"Srf123"
+		]
+	},
+	"cosmos-anonymous": "ಅನಾಮಧೇಯ",
+	"cosmos-counter-label": "{{PLURAL:$1|ಲೇಖನ|ಲೇಖನಗಳು}}",
+	"cosmos-createpage-header": "ಹೊಸ ಲೇಖನವನ್ನು ರಚಿಸಿ",
+	"cosmos-createpage-input-label": "ನಿಮ್ಮ ಪುಟದ ಶೀರ್ಷಿಕೆಯನ್ನು ಇಲ್ಲಿ ಬರೆಯಿರಿ:",
+	"cosmos-action-addsection": "ಹೊಸ ವಿಷಯ",
+	"cosmos-action-cancel": "ರದ್ದುಮಾಡಿ",
+	"cosmos-add-new-image": "ಹೊಸ ಚಿತ್ರ ಸೇರಿಸಿ",
+	"cosmos-add-new-page-title": "ಹೊಸ ಪುಟ ಸೇರಿಸಿ",
+	"cosmos-anon-add-new-page-text": "ಹೊಸ ಪುಟ ಸೇರಿಸಿ",
+	"cosmos-newfiles": "ಹೊಸ ಕಡತಗಳು",
+	"cosmos-themedesigner-help-6": "ಕೊಂಡಿಗಳ ಬಣ್ಣ."
+}
