@@ -2,15 +2,15 @@
 
 namespace MediaWiki\Skins\Cosmos;
 
-use ExtensionRegistry;
+use MediaWiki\Context\RequestContext;
 use MediaWiki\Html\Html;
 use MediaWiki\MediaWikiServices;
+use MediaWiki\Parser\Sanitizer;
+use MediaWiki\Registration\ExtensionRegistry;
+use MediaWiki\SpecialPage\SpecialPage;
 use MediaWiki\Title\Title;
 use MessageLocalizer;
 use ObjectCache;
-use RequestContext;
-use Sanitizer;
-use SpecialPage;
 use Wikimedia\LightweightObjectStore\ExpirationAwareness;
 
 class CosmosNavigation implements ExpirationAwareness {

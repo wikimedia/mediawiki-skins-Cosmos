@@ -2,17 +2,17 @@
 
 namespace MediaWiki\Skins\Cosmos;
 
-use Config;
-use ConfigFactory;
 use CookieWarning\Decisions as CookieWarningDecisions;
-use ExtensionRegistry;
-use Language;
+use MediaWiki\Config\Config;
+use MediaWiki\Config\ConfigFactory;
+use MediaWiki\Language\Language;
 use MediaWiki\Languages\LanguageNameUtils;
 use MediaWiki\Permissions\PermissionManager;
+use MediaWiki\Registration\ExtensionRegistry;
 use MediaWiki\SpecialPage\SpecialPageFactory;
+use MediaWiki\Title\TitleFactory;
 use MediaWiki\User\Options\UserOptionsManager;
 use SkinTemplate;
-use TitleFactory;
 use UserProfilePage;
 
 class SkinCosmos extends SkinTemplate {

@@ -3,8 +3,8 @@
 namespace MediaWiki\Skins\Cosmos;
 
 use File;
+use MediaWiki\Title\TitleFactory;
 use RepoGroup;
-use TitleFactory;
 
 class CosmosWordmarkLookup {
 

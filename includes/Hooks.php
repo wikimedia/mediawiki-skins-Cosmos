@@ -6,23 +6,23 @@ use ALItem;
 use ALRow;
 use ALSection;
 use ALTree;
+use MediaWiki\Content\WikitextContent;
 use MediaWiki\EditPage\EditPage;
 use MediaWiki\Hook\AlternateEditPreviewHook;
 use MediaWiki\Hook\BeforeInitializeHook;
 use MediaWiki\Hook\GetDoubleUnderscoreIDsHook;
-use MediaWiki\Hook\OutputPageBodyAttributesHook;
-use MediaWiki\Hook\OutputPageParserOutputHook;
 use MediaWiki\Html\Html;
+use MediaWiki\Output\Hook\OutputPageBodyAttributesHook;
+use MediaWiki\Output\Hook\OutputPageParserOutputHook;
+use MediaWiki\Output\OutputPage;
+use MediaWiki\Parser\Parser;
+use MediaWiki\Parser\ParserOutput;
+use MediaWiki\Parser\Sanitizer;
 use MediaWiki\ResourceLoader as RL;
 use MediaWiki\Skins\Hook\SkinPageReadyConfigHook;
 use MediaWiki\Title\Title;
 use ObjectCache;
-use OutputPage;
-use Parser;
-use ParserOutput;
-use Sanitizer;
 use Skin;
-use WikitextContent;
 
 class Hooks implements
 	AlternateEditPreviewHook,

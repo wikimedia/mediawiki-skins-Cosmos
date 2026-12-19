@@ -2,17 +2,17 @@
 
 namespace MediaWiki\Skins\Cosmos;
 
-use IContextSource;
 use MediaWiki\Config\ServiceOptions;
+use MediaWiki\Context\IContextSource;
 use MediaWiki\Html\Html;
 use MediaWiki\Linker\LinkRenderer;
 use MediaWiki\Skins\Cosmos\Hooks\CosmosHookRunner;
 use MediaWiki\SpecialPage\SpecialPageFactory;
+use MediaWiki\Title\TitleValue;
 use MediaWiki\User\UserFactory;
-use MWTimestamp;
+use MediaWiki\Utils\MWTimestamp;
 use RecentChange;
-use TitleValue;
-use WANObjectCache;
+use Wikimedia\ObjectCache\WANObjectCache;
 use Wikimedia\Rdbms\ILoadBalancer;
 use Wikimedia\Rdbms\SelectQueryBuilder;
 

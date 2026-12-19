@@ -3,24 +3,24 @@
 namespace MediaWiki\Skins\Cosmos;
 
 use BaseTemplate;
-use Config;
 use CookieWarning\Decisions as CookieWarningDecisions;
 use CookieWarning\Hooks as CookieWarningHooks;
-use ExtensionRegistry;
-use Language;
+use MediaWiki\Config\Config;
 use MediaWiki\Html\Html;
+use MediaWiki\Language\Language;
 use MediaWiki\Languages\LanguageNameUtils;
 use MediaWiki\Linker\Linker;
+use MediaWiki\Parser\Sanitizer;
 use MediaWiki\Permissions\PermissionManager;
+use MediaWiki\Registration\ExtensionRegistry;
+use MediaWiki\SiteStats\SiteStats;
+use MediaWiki\SpecialPage\SpecialPage;
 use MediaWiki\SpecialPage\SpecialPageFactory;
 use MediaWiki\Specials\SpecialWantedPages;
 use MediaWiki\Title\Title;
+use MediaWiki\Title\TitleFactory;
 use MediaWiki\User\Options\UserOptionsManager;
-use Sanitizer;
-use SiteStats;
-use SpecialPage;
 use Telepedia\UserProfileV2\Avatar\UserProfileV2Avatar;
-use TitleFactory;
 use wAvatar;
 
 class CosmosTemplate extends BaseTemplate {

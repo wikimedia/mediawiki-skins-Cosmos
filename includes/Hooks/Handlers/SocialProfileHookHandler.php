@@ -2,18 +2,18 @@
 
 namespace MediaWiki\Skins\Cosmos\Hooks\Handlers;
 
-use Config;
-use ConfigFactory;
-use IContextSource;
+use MediaWiki\Config\Config;
+use MediaWiki\Config\ConfigFactory;
+use MediaWiki\Content\TextContent;
+use MediaWiki\Context\IContextSource;
 use MediaWiki\Html\Html;
 use MediaWiki\Page\WikiPageFactory;
+use MediaWiki\Parser\Sanitizer;
 use MediaWiki\Skins\Cosmos\SkinCosmos;
+use MediaWiki\SpecialPage\SpecialPage;
+use MediaWiki\Title\TitleFactory;
+use MediaWiki\User\User;
 use MediaWiki\User\UserGroupManager;
-use Sanitizer;
-use SpecialPage;
-use TextContent;
-use TitleFactory;
-use User;
 use UserProfilePage;
 
 class SocialProfileHookHandler {

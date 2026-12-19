@@ -1,6 +1,7 @@
 <?php
 
 use MediaWiki\Config\ServiceOptions;
+use MediaWiki\Context\RequestContext;
 use MediaWiki\MediaWikiServices;
 use MediaWiki\Skins\Cosmos\CosmosBackgroundLookup;
 use MediaWiki\Skins\Cosmos\CosmosConfig;

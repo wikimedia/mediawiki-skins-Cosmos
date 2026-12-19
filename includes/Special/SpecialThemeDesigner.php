@@ -2,11 +2,11 @@
 
 namespace MediaWiki\Skins\Cosmos\Special;
 
-use BagOStuff;
-use FormSpecialPage;
 use MediaWiki\Html\Html;
 use MediaWiki\Skins\Cosmos\CosmosConfig;
+use MediaWiki\SpecialPage\FormSpecialPage;
 use ObjectCache;
+use Wikimedia\ObjectCache\BagOStuff;
 
 class SpecialThemeDesigner extends FormSpecialPage {
 	/** @var BagOStuff */
